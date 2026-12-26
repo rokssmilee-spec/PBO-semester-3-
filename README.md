@@ -1,17 +1,51 @@
-# kasirku_mini2
+Kasirku Mini 2
 
-A new Flutter project.
+Aplikasi Kasir berbasis Flutter yang menggunakan Supabase sebagai backend untuk mengelola data aplikasi.
 
-## Getting Started
+1. Anggota Kelompok
 
-This project is a starting point for a Flutter application.
+No| Nama| NIM| Peran
+1| Mahasiswa A| Sesuai modul| Pengembangan aplikasi
+2| Mahasiswa B| Sesuai modul| Pengembangan aplikasi
+3| Mahasiswa C| Sesuai modul| Form dan Dokumentasi
 
-A few resources to get you started if this is your first Flutter project:
+2. Teknologi yang Digunakan
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Supabase
+- GitHub
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3. Cara Setup Supabase
+
+1. Buat project baru di Supabase.
+2. Buka bagian Project Settings.
+3. Pilih menu API.
+4. Salin Project URL dan Anon Key.
+5. Masukkan konfigurasi tersebut ke file "env.json".
+
+4. Konfigurasi env.json
+
+Buat file "env.json" pada folder utama proyek.
+
+Isi dengan konfigurasi berikut:
+
+{
+  "SUPABASE_URL": "URL_SUPABASE_KAMU",
+  "SUPABASE_ANON_KEY": "ANON_KEY_SUPABASE_KAMU"
+}
+
+Ganti nilai tersebut dengan URL dan Anon Key dari project Supabase.
+
+Jangan membagikan API key rahasia atau Service Role Key ke publik.
+
+5. Cara Menjalankan Aplikasi
+
+1. Pastikan Flutter sudah terinstal.
+2. Buka folder proyek.
+3. Jalankan perintah:
+
+flutter pub get
+
+4. Jalankan aplikasi menggunakan konfigurasi "env.json" sesuai pengaturan proyek.
+5. Past
