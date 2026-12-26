@@ -5,9 +5,9 @@ Aplikasi Kasir berbasis Flutter yang menggunakan Supabase sebagai backend untuk 
 1. Anggota Kelompok
 
 No| Nama| NIM| Peran
-1| Mahasiswa A| Sesuai modul| Pengembangan aplikasi
-2| Mahasiswa B| Sesuai modul| Pengembangan aplikasi
-3| Mahasiswa C| Sesuai modul| Form dan Dokumentasi
+1| Mohammad Subkhi A| 25090050| Mahasiswa A
+2| Mohammad Nashiruddin Albani B| 25090044|  Mahasiswa B
+3| Tubagus Dwi P  C| 25090056l|  Mahasiswa C
 
 2. Teknologi yang Digunakan
 
